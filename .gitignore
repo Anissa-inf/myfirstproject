@@ -3,3 +3,13 @@ __pycache__/
 .pytest_cache/
 venv/
 .venv/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.log
